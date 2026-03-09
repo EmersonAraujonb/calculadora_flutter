@@ -1,17 +1,55 @@
-# calculator
+# 🧮 Calculator
 
-A new Flutter project.
+A feature-rich calculator app built with **Flutter**, supporting basic arithmetic operations, calculation history, and dark/light theme toggling.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- Basic arithmetic: addition, subtraction, multiplication, and division
+- Real-time expression display
+- Calculation history with the ability to clear it
+- Dark / Light theme toggle
+- Error handling (e.g. division by zero, invalid operations)
+- Responsive button layout
 
-A few resources to get you started if this is your first Flutter project:
+## 📁 Project Structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```
+lib/
+├── main.dart                  # App entry point, theme management
+├── enum/
+│   └── operation.type.dart    # Enum for operation types (+, -, *, /)
+├── pages/
+│   ├── calculator.page.dart   # Main calculator screen
+│   └── historic.page.dart     # Calculation history screen
+└── widgets/
+    └── button.widget.dart     # Reusable calculator button widget
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Flutter SDK](https://flutter.dev/docs/get-started/install) (>= 3.0)
+- Dart SDK (included with Flutter)
+
+### Running the app
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 🛠️ Built With
+
+- [Flutter](https://flutter.dev/) - UI framework
+- [Dart](https://dart.dev/) - Programming language
+- Material 3 design system
+
+## 📱 Supported Platforms
+
+- Android
+- iOS
+- Web
+- Linux
+- macOS
+- Windows
